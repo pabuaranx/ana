@@ -9,7 +9,7 @@ ini_set('display_errors', 1);
 set_time_limit(120);
 
 $SOURCE_FILE = __DIR__ . "/raw.m3u";
-$OUTPUT_FILE = __DIR__ . "/rama1.m3u";
+$OUTPUT_FILE = __DIR__ . "/p/anuu";
 
 $NAMA_KATEGORI = "LIVE EVENT";
 $LOGO_LAMA_DOMAIN = "generate_vs.php";
@@ -205,6 +205,7 @@ while ($i < $total) {
 }
 
 $isi_final = implode("\n", $new_lines) . "\n";
+if (!is_dir(dirname($OUTPUT_FILE))) mkdir(dirname($OUTPUT_FILE), 0755, true);
 $hasil = file_put_contents($OUTPUT_FILE, $isi_final);
 if ($hasil === false) echo "\n❌ GAGAL SIMPAN!\n";
 else { echo "\n✅ BERHASIL SIMPAN! $hasil byte ke $OUTPUT_FILE\n"; }
