@@ -1,0 +1,40 @@
+name: Update lipe
+
+on:
+  schedule:
+    - cron: '*/15 * * * *' # tiap 15 menit
+  workflow_dispatch: # tombol Run manual
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Setup Node + Playwright
+        run: |
+          npm init -y
+          npm i playwright
+          npx playwright install chromium --with-deps
+
+      - name: 1. Fetch mentahan pake browser asli
+        run: node fetch.js
+
+      - name: 2. Olah jadi LIVE EVENT pake script PHP
+        run: php eve-github.php
+
+      - name: 3. Push hasil ke repo
+        run: |
+          git config user.name "bot-rama"
+          git config user.email "bot@rama.id"
+          git add rama1.m3u
+          git commit -m "update $(date +'%d-%m %H:%M')" || echo "gak ada perubahan"
+          git push
