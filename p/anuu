@@ -1,6 +1,18 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
+#EXTINF:-1 tvg-id="mp4487612" tvg-name="KITCHEE ANJENG VS KUCHING FA • AFC CHAMPIONS LEAGUE TWO" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F8d9561a580262bbe28642af67c42cf83.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F81f5727743f8759ae7a99b8d7f2557e3.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] KITCHEE ANJENG VS KUCHING FA • AFC CHAMPIONS LEAGUE TWO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4487612.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4487613" tvg-name="PHNOM PENH CROWN VS GANGWON FC • AFC CHAMPIONS LEAGUE TWO" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F03dd1707147dbd5897a8dcae40991e2c.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F771a93ae7f62b1a47a71c3d62b89dca3.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] PHNOM PENH CROWN VS GANGWON FC • AFC CHAMPIONS LEAGUE TWO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4487613.m3u8?sport=1&direct=1
 #EXTINF:-1 tvg-id="mp4527087" tvg-name="SEMEN PADANG VS PSPS RIAU • IDN LC" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F9e3f239ce165426aad6cbcd64b7679da.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F54150eb8241c11d0679cdd0069e13e4f.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] SEMEN PADANG VS PSPS RIAU • IDN LC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
@@ -19,6 +31,18 @@ https://tvplay.my.id/file/startplay/madplaylist/live/4344887.m3u8?sport=1&direct
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://tvplay.my.id/file/startplay/madplaylist/live/4344913.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4514628" tvg-name="SHABAB AL SAHEL VS TRIPOLI • LIGA UTAMA LEBANON" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3787e09608acdc458bb8a10e9d8dfbb6.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fcafc44f8b7a062e47efc9d224354cbfa.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] SHABAB AL SAHEL VS TRIPOLI • LIGA UTAMA LEBANON
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4514628.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4514629" tvg-name="NEJMEH SC VS AL-ABBASSIEH FC • LIGA UTAMA LEBANON" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd07d05c050874c9777e871cbfc7d6414.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F47ce004437d16609ce761b32e2df08d7.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] NEJMEH SC VS AL-ABBASSIEH FC • LIGA UTAMA LEBANON
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4514629.m3u8?sport=1&direct=1
 #EXTINF:-1 tvg-id="mp4532676" tvg-name="GORNIK LECZNA VS WISLA PLOCK • PIALA POLANDIA" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F6e439947a099fe7afb6f67968dd48ac2.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ffe2e0149c2ee47aee1338f2b152e2962.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] GORNIK LECZNA VS WISLA PLOCK • PIALA POLANDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
@@ -43,12 +67,6 @@ https://tvplay.my.id/file/startplay/madplaylist/live/2293459.m3u8?sport=3&direct
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://tvplay.my.id/file/startplay/madplaylist/live/2291351.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2288056" tvg-name="LG SAKERS VS ANYANG KGC • KBL" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LG SAKERS VS ANYANG KGC • KBL
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2288056.m3u8?sport=2&direct=1
 #EXTINF:-1 tvg-id="mp2288061" tvg-name="SHANDONG W VS SHANGHAI W • WCBA WANITA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] SHANDONG W VS SHANGHAI W • WCBA WANITA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
