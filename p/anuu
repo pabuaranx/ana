@@ -1,57 +1,9 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
-#EXTINF:-1 tvg-id="mp4535962" tvg-name="SAN JOSE EARTHQUAKES VS HOUSTON DYNAMO • MLS AMERIKA SERIKAT" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F7079d708b4e391c0c26b20da7b2fb32c.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F2d21e6bbd505075b1bc6df8b5a887e8f.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] SAN JOSE EARTHQUAKES VS HOUSTON DYNAMO • MLS AMERIKA SERIKAT
+#EXTINF:-1 tvg-id="mp2291354" tvg-name="LEQUIOS VS AUSTRIA • JAPAN WINTER LEAGUE" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LEQUIOS VS AUSTRIA • JAPAN WINTER LEAGUE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4535962.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp2291353" tvg-name="EISA VS ORIONS • JAPAN WINTER LEAGUE" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] EISA VS ORIONS • JAPAN WINTER LEAGUE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2291353.m3u8?sport=4&direct=1
-#EXTINF:-1 tvg-id="mp2288041" tvg-name="PHOENIX SUNS VS SACRAMENTO KINGS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] PHOENIX SUNS VS SACRAMENTO KINGS • NBA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2288041.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2288049" tvg-name="LOS ANGELES CLIPPERS VS MINNESOTA TIMBERWOLVES • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LOS ANGELES CLIPPERS VS MINNESOTA TIMBERWOLVES • NBA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2288049.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2288042" tvg-name="UTAH UNIVERSITY VS CALIFORNIA • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] UTAH UNIVERSITY VS CALIFORNIA • NCAA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2288042.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2287195" tvg-name="SANTA CLARA VS CALIFORNIA STATE UNIVERSITY FRESNO BULLDOG • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] SANTA CLARA VS CALIFORNIA STATE UNIVERSITY FRESNO BULLDOG • NCAA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2287195.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2287196" tvg-name="SAN FRANCISCO VS UNLV • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] SAN FRANCISCO VS UNLV • NCAA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2287196.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2288245" tvg-name="UTAH HOCKEY CLUB VS WINNIPEG JETS • NATIONAL HOCKEY LEAGUE" tvg-logo="https://defira.my.id/sett/ev-kecil.webpg" group-title="LIVE EVENT",[ 🟢 LIVE ] UTAH HOCKEY CLUB VS WINNIPEG JETS • NATIONAL HOCKEY LEAGUE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2288245.m3u8?sport=11&direct=1
-#EXTINF:-1 tvg-id="mp1981044" tvg-name="25M CHAMPS: DAY 3 AM • ARTISTIC SWIMMING" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] 25M CHAMPS: DAY 3 AM • ARTISTIC SWIMMING
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/1981044.m3u8?sport=90&direct=1
+https://tvplay.my.id/file/startplay/madplaylist/live/2291354.m3u8?sport=4&direct=1
