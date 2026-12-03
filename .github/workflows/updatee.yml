@@ -1,8 +1,6 @@
 name: Update lipe
 
 on:
-  schedule:
-    - cron: '*/10 * * * *' # tiap 15 menit
   workflow_dispatch: # tombol Run manual
 
 permissions:
