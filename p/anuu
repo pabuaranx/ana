@@ -1,60 +1,162 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Donasi ++" tvg-logo="https://static.vecteezy.com/system/resources/previews/054/224/335/non_2x/charity-icon-colored-outline-icon-style-hand-giving-money-icon-related-to-donation-and-charity-donation-elements-illustration-vector.jpg" group-title="LIVE EVENT",Donasi ++
 https://github.com/rohmanabdu/cloudd/raw/refs/heads/main/awal.mp4
-#EXTINF:-1 tvg-id="mp4532535" tvg-name="BOCA JUNIORS VS PLATENSE • COPA ARGENTINA" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fdadc7fc58b2f470a8986ee1bee0cccbe.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F9b93de34f1374626ad7c685bec61324b.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] BOCA JUNIORS VS PLATENSE • COPA ARGENTINA
+#EXTINF:-1 tvg-id="mp4536219" tvg-name="CS CARTAGINES VS ALAJUELENSE • CONCACAF CENTRAL AMERICAN CUP" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F9699f5f6a3261c965e09361142dbbdc9.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff65f7ccfb6989fb3af9b9ff1a6f46c25.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] CS CARTAGINES VS ALAJUELENSE • CONCACAF CENTRAL AMERICAN CUP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4532535.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp4488657" tvg-name="DEPORTIVO RECOLETA VS SPORTIVO LUQUENO • DIVISI PRIMER PARAGUAY" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff7e33bab2469f4e5b80d4d47cd92b381.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F5faf6a99f55222ddc1afec6efa27963d.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] DEPORTIVO RECOLETA VS SPORTIVO LUQUENO • DIVISI PRIMER PARAGUAY
+https://tvplay.my.id/file/startplay/madplaylist/live/4536219.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4523398" tvg-name="ORIENTE PETROLERO VS BOLIVAR • DIVISI PROFESIONAL BOLIVIA" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fab775dc9c2e7d1909d28350a700ee4b1.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F97b953630af2877305a6bcb90444dc72.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] ORIENTE PETROLERO VS BOLIVAR • DIVISI PROFESIONAL BOLIVIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4488657.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp4523381" tvg-name="THE STRONGEST" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F7217d3ac5f9259306e99389e45c40c9a.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F16bffb304008e389871037fd87b6adf4.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] THE STRONGEST
+https://tvplay.my.id/file/startplay/madplaylist/live/4523398.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4537046" tvg-name="UNAN-MANAGUA VS MANAGUA FC • DIVISI UTAMA NIKARAGUA" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fde4489efe5823c054e0f95e37caa3c65.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe2ee59096dca5411532787f1c5b4cc8e.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] UNAN-MANAGUA VS MANAGUA FC • DIVISI UTAMA NIKARAGUA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4523381.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp4533039" tvg-name="ONCE CALDAS VS INDEPENDIENTE MEDELLIN • LIGA PRIMERA A KOLOMBIA" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb060f70150fe2b52fba8aa026a930c4e.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F9a1ee5be318243119bc7dede91e375ea.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] ONCE CALDAS VS INDEPENDIENTE MEDELLIN • LIGA PRIMERA A KOLOMBIA
+https://tvplay.my.id/file/startplay/madplaylist/live/4537046.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323268" tvg-name="ATLETICO PARANAENSE VS SAO PAULO • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F1b54e9fdbe9c936023c55299da4165b7.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F31f5171de0e1404fdebcef19cd7cd409.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] ATLETICO PARANAENSE VS SAO PAULO • LIGA BRAZIL SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4533039.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp4535649" tvg-name="O.HIGGINS VS COLO COLO • PIALA CHILI" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F5b7e2bd8e447df96759bba3e225960ea.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb641a84c2286632196e3cb0614a41fc2.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] O.HIGGINS VS COLO COLO • PIALA CHILI
+https://tvplay.my.id/file/startplay/madplaylist/live/4323268.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323269" tvg-name="REMO VS CORINTHIANS PAULISTA • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F8d4ae02740684681d297792508ed0e70.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Faa4d61da1df31972e52e1e62f90ec558.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] REMO VS CORINTHIANS PAULISTA • LIGA BRAZIL SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4535649.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp4536216" tvg-name="DEPORTIVO MADRYN VS CLUB ATLÉTICO ATLANTA • PRIMERA B NACIONAL" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe360a21ac8b1197a7108e1c8129d707b.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F1173dcf4726c8da0e9c133b306bab95d.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] DEPORTIVO MADRYN VS CLUB ATLÉTICO ATLANTA • PRIMERA B NACIONAL
+https://tvplay.my.id/file/startplay/madplaylist/live/4323269.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323271" tvg-name="BRAGANTINO VS FLUMINENSE • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F9e9d18ccd36d42462fc896e22de890c2.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa6bce9adfac7903426bed2b253991a18.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] BRAGANTINO VS FLUMINENSE • LIGA BRAZIL SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4536216.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp4536217" tvg-name="COLON DE SANTA FE VS TRISTAN SUAREZ • PRIMERA B NACIONAL" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa7fa07ce3b6d59d682c8c18ce44cf2fb.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fa4967ba8c3ca4f7889eac544f7b4798e.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] COLON DE SANTA FE VS TRISTAN SUAREZ • PRIMERA B NACIONAL
+https://tvplay.my.id/file/startplay/madplaylist/live/4323271.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323272" tvg-name="VASCO DA GAMA VS VITORIA • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff110dc3a4406e67ecbc46511a7ea83f7.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb44aef0db79a96caff676333b2e5ff7b.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] VASCO DA GAMA VS VITORIA • LIGA BRAZIL SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/4536217.m3u8?sport=1&direct=1
-#EXTINF:-1 tvg-id="mp2287983" tvg-name="NEW HAMPSHIRE VS HARVARD • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] NEW HAMPSHIRE VS HARVARD • NCAA
+https://tvplay.my.id/file/startplay/madplaylist/live/4323272.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323279" tvg-name="SANTOS VS BOTAFOGO RJ • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F0840bace9b911b3f0dbadb710ea20316.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F5d83c47462e5afb6f1add0ad508c300b.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] SANTOS VS BOTAFOGO RJ • LIGA BRAZIL SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2287983.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2287984" tvg-name="WESTERN CAROLINA VS PIEDMONT • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] WESTERN CAROLINA VS PIEDMONT • NCAA
+https://tvplay.my.id/file/startplay/madplaylist/live/4323279.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323280" tvg-name="ESPORTE CLUBE BAHIA VS ATLETICO MINEIRO • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F20456802ad5f8243dc282c4650c414e1.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F079e86cebd6511ce807cc6073a3e26ee.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] ESPORTE CLUBE BAHIA VS ATLETICO MINEIRO • LIGA BRAZIL SERIE A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2287984.m3u8?sport=2&direct=1
+https://tvplay.my.id/file/startplay/madplaylist/live/4323280.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323302" tvg-name="FLAMENGO VS CHAPECOENSE • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff19b2f9fa5b0c72acc262bc4f0d2cd77.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F4970b9a9a215c78759a6bb84ecaa3701.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] FLAMENGO VS CHAPECOENSE • LIGA BRAZIL SERIE A
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4323302.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323304" tvg-name="PALMEIRAS VS CORITIBA • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe6a85b64d28f448601e90857eb799140.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F4f7a0095b9a3a4756318efd55451badb.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] PALMEIRAS VS CORITIBA • LIGA BRAZIL SERIE A
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4323304.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323306" tvg-name="GREMIO VS MIRASSOL • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fe1f593199d4ee1d98b2db8a9522b605f.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fb20645448c644b701286477f55b11e24.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] GREMIO VS MIRASSOL • LIGA BRAZIL SERIE A
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4323306.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4323309" tvg-name="CRUZEIRO VS SC INTERNACIONAL  • LIGA BRAZIL SERIE A" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F3fe9281df0fdaf026741ff54ac24bdeb.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F7fc8831956b0f4fab51d0390a3957780.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] CRUZEIRO VS SC INTERNACIONAL  • LIGA BRAZIL SERIE A
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4323309.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4536221" tvg-name="LOBOS UPNFM VS FC MOTAGUA • LIGA NACIONAL" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F9794409b3b15bb9ac9d9df637b249a51.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F8e1e189812b7c939bcbeb55a07ef6a2e.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] LOBOS UPNFM VS FC MOTAGUA • LIGA NACIONAL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4536221.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4535963" tvg-name="NEW ENGLAND REVOLUTION VS PHILADELPHIA UNION • MLS AMERIKA SERIKAT" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Ff1b7c49790e05778f194ed436515b240.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F574f1ee560e8835e605176cac36a87db.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] NEW ENGLAND REVOLUTION VS PHILADELPHIA UNION • MLS AMERIKA SERIKAT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4535963.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp4536578" tvg-name="SAN MARCOS DE ARICA VS DEPORTES ANTOFAGASTA • PRIMERA B CHILE" tvg-logo="https://defira.my.id/logox/buat3.php?home=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2F049a6388ee495cc97b595678605d17ec.png%21w80&away=https%3A%2F%2Flogos1.tcpwe138stya.ru%2Faelogo%2Ffootball%2Fteam%2Fd5fcb1f5fa4781a872eb40a81563c526.png%21w80" group-title="LIVE EVENT",[ 🟢 LIVE ] SAN MARCOS DE ARICA VS DEPORTES ANTOFAGASTA • PRIMERA B CHILE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/4536578.m3u8?sport=1&direct=1
+#EXTINF:-1 tvg-id="mp2288017" tvg-name="FORT WAYNE MAD ANTS VS GRAND RAPIDS GOLD • LIGA G NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] FORT WAYNE MAD ANTS VS GRAND RAPIDS GOLD • LIGA G NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288017.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287987" tvg-name="DETROIT PISTONS VS MEMPHIS GRIZZLIES • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] DETROIT PISTONS VS MEMPHIS GRIZZLIES • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287987.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287988" tvg-name="PHILADELPHIA 76ERS VS DENVER NUGGETS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] PHILADELPHIA 76ERS VS DENVER NUGGETS • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287988.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288020" tvg-name="BOSTON CELTICS VS CHARLOTTE HORNETS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] BOSTON CELTICS VS CHARLOTTE HORNETS • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288020.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288024" tvg-name="DALLAS MAVERICKS VS ORLANDO MAGIC • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] DALLAS MAVERICKS VS ORLANDO MAGIC • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288024.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288025" tvg-name="MILWAUKEE BUCKS VS NEW YORK KNICKS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] MILWAUKEE BUCKS VS NEW YORK KNICKS • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288025.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288026" tvg-name="NEW ORLEANS PELICANS VS LOS ANGELES LAKERS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] NEW ORLEANS PELICANS VS LOS ANGELES LAKERS • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288026.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288027" tvg-name="OKLAHOMA CITY THUNDER VS BROOKLYN NETS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] OKLAHOMA CITY THUNDER VS BROOKLYN NETS • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288027.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288028" tvg-name="ATLANTA HAWKS VS INDIANA PACERS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] ATLANTA HAWKS VS INDIANA PACERS • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288028.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288029" tvg-name="SAN ANTONIO SPURS VS TORONTO RAPTORS • NBA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] SAN ANTONIO SPURS VS TORONTO RAPTORS • NBA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288029.m3u8?sport=2&direct=1
 #EXTINF:-1 tvg-id="mp2287180" tvg-name="EASTERN MICHIGAN VS MASSACHUSETTS • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] EASTERN MICHIGAN VS MASSACHUSETTS • NCAA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
@@ -73,9 +175,261 @@ https://tvplay.my.id/file/startplay/madplaylist/live/2287187.m3u8?sport=2&direct
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://tvplay.my.id/file/startplay/madplaylist/live/2287985.m3u8?sport=2&direct=1
-#EXTINF:-1 tvg-id="mp2293304" tvg-name="MIAMI FLORIDA WOMEN VS FLORIDA WOMEN • WOMEN'S NATIONAL COLLEGIATE ATHLETIC ASSOCIATION" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] MIAMI FLORIDA WOMEN VS FLORIDA WOMEN • WOMEN'S NATIONAL COLLEGIATE ATHLETIC ASSOCIATION
+#EXTINF:-1 tvg-id="mp2287182" tvg-name="MARSHALL VS NC WILMINGTON • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] MARSHALL VS NC WILMINGTON • NCAA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://tvplay.my.id/file/startplay/madplaylist/live/2293304.m3u8?sport=2&direct=1
+https://tvplay.my.id/file/startplay/madplaylist/live/2287182.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287991" tvg-name="NEW JERSEY TECH VS NAVY • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] NEW JERSEY TECH VS NAVY • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287991.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287996" tvg-name="WESTERN MICHIGAN VS BUFFALO • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] WESTERN MICHIGAN VS BUFFALO • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287996.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287997" tvg-name="DAVIDSON VS DARTMOUTH • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] DAVIDSON VS DARTMOUTH • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287997.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288002" tvg-name="CINCINNATI VS MONMOUTH • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] CINCINNATI VS MONMOUTH • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288002.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288005" tvg-name="QUEENS UNIVERSITY OF CHARLOTTE VS COASTAL CAROLINA • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] QUEENS UNIVERSITY OF CHARLOTTE VS COASTAL CAROLINA • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288005.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288006" tvg-name="PURDUE UNIVERSITY FORT WAYNE VS MERCY • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] PURDUE UNIVERSITY FORT WAYNE VS MERCY • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288006.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288007" tvg-name="LONGWOOD VS CAMPBELL • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LONGWOOD VS CAMPBELL • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288007.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288008" tvg-name="ILLINOIS" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] ILLINOIS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288008.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288009" tvg-name="XAVIER UNIVERSITY VS TEXAS SOUTHERN • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] XAVIER UNIVERSITY VS TEXAS SOUTHERN • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288009.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288010" tvg-name="STETSON VS TRINITY BAPTIST • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] STETSON VS TRINITY BAPTIST • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288010.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288013" tvg-name="MIANI" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] MIANI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288013.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288015" tvg-name="LEHIGH VS PENN ST.-SCRANTON • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LEHIGH VS PENN ST.-SCRANTON • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288015.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287181" tvg-name="AKRON VS BALL STATE • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] AKRON VS BALL STATE • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287181.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287184" tvg-name="SOUTH CAROLINA UPSTATE VS GEORGIA SOUTHERN • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] SOUTH CAROLINA UPSTATE VS GEORGIA SOUTHERN • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287184.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287185" tvg-name="FLORIDA INTL VS FLORIDA ATLANTIC • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] FLORIDA INTL VS FLORIDA ATLANTIC • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287185.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287990" tvg-name="DELAWARE VS BUCKNELL • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] DELAWARE VS BUCKNELL • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287990.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287992" tvg-name="DAYTON VS LOYOLA MARYLAND • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] DAYTON VS LOYOLA MARYLAND • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287992.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287994" tvg-name="SOUTH FLORIDA VS UNIVERSITY OF WEST FLORIDA • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] SOUTH FLORIDA VS UNIVERSITY OF WEST FLORIDA • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287994.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287995" tvg-name="OAKLAND VS NORTHERN KENTUCKY • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] OAKLAND VS NORTHERN KENTUCKY • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287995.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287999" tvg-name="HIGH POINT VS GEORGE MASON • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] HIGH POINT VS GEORGE MASON • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287999.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288000" tvg-name="MANHATTAN VS ST. PETERS • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] MANHATTAN VS ST. PETERS • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288000.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288011" tvg-name="EASTERN KENTUCKY VS TENNESSEE-MARTIN • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] EASTERN KENTUCKY VS TENNESSEE-MARTIN • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288011.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288012" tvg-name="LAMAR VS LOUISIANA MONROE • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LAMAR VS LOUISIANA MONROE • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288012.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288014" tvg-name="KENT STATE VS BOWLING GREEN • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] KENT STATE VS BOWLING GREEN • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288014.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288018" tvg-name="VIRGINIA VS KENTUCKY • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] VIRGINIA VS KENTUCKY • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288018.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287190" tvg-name="UNIVERSITY OF ALABAMA AT BIRMINGHAM VS SAMFORD • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] UNIVERSITY OF ALABAMA AT BIRMINGHAM VS SAMFORD • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287190.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288023" tvg-name="MOREHEAD STATE VS BELLARMINE UNIVERSITY • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] MOREHEAD STATE VS BELLARMINE UNIVERSITY • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288023.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287191" tvg-name="TARLETON STATE UNIVERSITY VS RANDALL • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] TARLETON STATE UNIVERSITY VS RANDALL • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287191.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2287214" tvg-name="LIPSCOMB VS UNC ASHEVILLE • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LIPSCOMB VS UNC ASHEVILLE • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2287214.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288030" tvg-name="LOUISIANA LAFAYETTE VS HOUSTON CHRISTIAN UNIVERSITY • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] LOUISIANA LAFAYETTE VS HOUSTON CHRISTIAN UNIVERSITY • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288030.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288031" tvg-name="EASTERN ILLINOIS VS ILLINOIS STATE • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] EASTERN ILLINOIS VS ILLINOIS STATE • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288031.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288032" tvg-name="HOUSTON VS CENTRAL ARKANSAS • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] HOUSTON VS CENTRAL ARKANSAS • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288032.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288033" tvg-name="OKLAHOMA STATE VS GRAND CANYON • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] OKLAHOMA STATE VS GRAND CANYON • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288033.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288034" tvg-name="TULSA VS HASKELL INDIAN NATIONS • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] TULSA VS HASKELL INDIAN NATIONS • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288034.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288035" tvg-name="CHARLOTTE VS UNI OF CHARLESTON • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] CHARLOTTE VS UNI OF CHARLESTON • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288035.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288036" tvg-name="MURRAY STATE VS CHICAGO STATE • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] MURRAY STATE VS CHICAGO STATE • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288036.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288038" tvg-name="SAINT LOUIS VS ARKANSAS-PINE BLUFF • NCAA" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] SAINT LOUIS VS ARKANSAS-PINE BLUFF • NCAA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288038.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2293207" tvg-name="NORTH TEXAS WOMEN VS BAYLOR WOMEN • WOMEN'S NATIONAL COLLEGIATE ATHLETIC ASSOCIATION" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",[ 🟢 LIVE ] NORTH TEXAS WOMEN VS BAYLOR WOMEN • WOMEN'S NATIONAL COLLEGIATE ATHLETIC ASSOCIATION
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2293207.m3u8?sport=2&direct=1
+#EXTINF:-1 tvg-id="mp2288239" tvg-name="FLORIDA EVERBLADES VS CINCINNATI CYCLONES • EAST COAST HOCKEY LEAGUE" tvg-logo="https://defira.my.id/sett/ev-kecil.webpg" group-title="LIVE EVENT",[ 🟢 LIVE ] FLORIDA EVERBLADES VS CINCINNATI CYCLONES • EAST COAST HOCKEY LEAGUE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288239.m3u8?sport=11&direct=1
+#EXTINF:-1 tvg-id="mp2288240" tvg-name="MONTREAL CANADIENS VS TAMPA BAY LIGHTNING • NATIONAL HOCKEY LEAGUE" tvg-logo="https://defira.my.id/sett/ev-kecil.webpg" group-title="LIVE EVENT",[ 🟢 LIVE ] MONTREAL CANADIENS VS TAMPA BAY LIGHTNING • NATIONAL HOCKEY LEAGUE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288240.m3u8?sport=11&direct=1
+#EXTINF:-1 tvg-id="mp2288241" tvg-name="ST. LOUIS BLUES VS PITTSBURGH PENGUINS • NATIONAL HOCKEY LEAGUE" tvg-logo="https://defira.my.id/sett/ev-kecil.webpg" group-title="LIVE EVENT",[ 🟢 LIVE ] ST. LOUIS BLUES VS PITTSBURGH PENGUINS • NATIONAL HOCKEY LEAGUE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/2288241.m3u8?sport=11&direct=1
+#EXTINF:-1 tvg-id="mp1981047" tvg-name="ONTARIO VS DAY 2 • GRAND SLAM OF CURLING" tvg-logo="https://defira.my.id/sett/ev-kecil.webp" group-title="LIVE EVENT",🔴 [LIVE] Thunder Bay,[ 🟢 LIVE ] ONTARIO VS DAY 2 • GRAND SLAM OF CURLING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://jack09eo.mpaver6fuiwild.my
+#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
+#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
+https://tvplay.my.id/file/startplay/madplaylist/live/1981047.m3u8?sport=90&direct=1
