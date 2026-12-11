@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QIA POCKET RADIO + TV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@900&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #1a1a1a;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 10px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .radio-unit {
+            background: #2c2c2c;
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+            border: 2px solid #444;
+        }
+
+        /* Tata letak utama: portrait tetap vertikal seperti tampilan awal */
+        .radio-main {
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Dalam landscape, layar di kiri dan tombol di kanan */
+        @media screen and (orientation: landscape) and (min-width: 560px) {
+            body {
+                align-items: flex-start;
+            }
+
+            .radio-unit {
+                max-width: 900px;
+            }
+
+            .radio-main {
+                display: grid;
+                grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr);
+                align-items: start;
+                gap: 20px;
+            }
+
+            .lcd-container,
+            .btn-grid {
+                margin-bottom: 0;
+            }
+        }
+
+        .branding {
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            color: #888;
+            margin-bottom: 12px;
+            text-align: center;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .lcd-container {
+            background: #000;
+            padding: 8px;
+            border-radius: 8px;
+            border: 6px solid #111;
+            margin-bottom: 20px;
+        }
+
+        .lcd-screen {
+            background: #5a8fb3; 
+            color: #000000;
+            height: 170px;
+            border-radius: 3px;
+            padding: 10px;
+            position: relative; /* Penting untuk overlay */
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.4);
+            transition: background 0.3s ease;
+        }
+
+        /* PERBAIKAN: Volume Overlay Menutup Seluruh LCD */
+        #volumeOverlay {
+            position: absolute;
+            top: 0; left: 0; 
+            width: 100%; height: 100%;
+            background: inherit; /* Mengikuti warna tombol Lamp */
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 100; /* Di atas segalanya */
+        }
+
+        .lcd-header {
+            display: flex;
+            justify-content: space-between;
+            font-family: 'Roboto Mono', monospace;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .signal-bars {
+            display: flex;
+            align-items: flex-end;
+            gap: 4px;
+        }
+
+        .bar {
+            width: 5px;
+            background-color: #000;
+            opacity: 0.1;
+            height: var(--h);
+            border-radius: 1px;
+        }
+
+        .bar.active { opacity: 1; }
+
+        .content-area {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .vol-bar-bg {
+            width: 70%;
+            height: 18px;
+            border: 2px solid #000;
+            margin-top: 10px;
+            position: relative;
+        }
+
+        #vol-bar-fill {
+            height: 100%;
+            background: #000;
+            width: 50%;
+        }
+
+        .channel-info {
+            text-align: center;
+            color: #000;
+        }
+
+        #channelName {
+            font-family: 'Roboto', sans-serif;
+            font-size: 26px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        #statusDisplay { font-size: 10px; font-family: 'Roboto Mono'; margin-top: 5px; font-weight: bold;}
+
+        /* TICKER SYSTEM */
+        .tickers-area {
+            border-top: 2px solid rgba(0,0,0,0.2);
+            padding-top: 6px;
+            margin-top: 5px;
+        }
+
+        .ticker-wrap {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            font-size: 11px;
+            font-weight: bold;
+            margin-bottom: 4px;
+            display: flex;
+        }
+
+        .quake-container {
+            background: #000;
+            border-radius: 3px;
+            padding: 2px 0;
+            overflow: hidden;
+            display: flex;
+        }
+
+        .quake-mover {
+            display: inline-flex;
+            animation: scroll-seamless 10s linear infinite;
+        }
+
+        .quake-item {
+            color: #5a8fb3;
+            padding-right: 100px;
+            text-transform: uppercase;
+        }
+
+        .news-mover {
+            display: inline-flex;
+            animation: scroll-seamless 40s linear infinite;
+        }
+
+        .news-item {
+            color: #000;
+            padding-right: 80px;
+        }
+
+        @keyframes scroll-seamless {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* CONTROLS */
+        .btn-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: linear-gradient(#4a4a4a, #2b2b2b);
+            border: 1px solid #111;
+            color: #fff;
+            padding: 14px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 3px 0 #000;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        .btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #000; }
+        
+        .btn-fav-toggle {
+            background: linear-gradient(#634a4a, #3d2b2b);
+        }
+        .is-favourited {
+            color: #ffeb3b;
+            border-color: #ffeb3b;
+        }
+
+        .playlist-box {
+            background: #111;
+            border-radius: 10px;
+            max-height: 150px;
+            overflow-y: auto;
+            border: 2px solid #222;
+        }
+
+        .playlist-item {
+            padding: 12px 15px;
+            border-bottom: 1px solid #1a1a1a;
+            cursor: pointer;
+            font-size: 13px;
+            color: #888;
+            text-align: left;
+            width: 100%;
+            background: none;
+            border: none;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .playlist-item.active { 
+            color: #fff; 
+            border-left: 5px solid #fff;
+            background: #1a1a1a;
+            font-weight: bold;
+        }
+        
+        .fav-star { color: #ffeb3b; margin-left: 5px; }
+
+        /* Penempatan Posisi Kolom Grid Tombol Baru */
+        .btn-nav-back { grid-column: 1; }
+        .btn-nav-next { grid-column: 2; }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+        audio { display: none; }
+
+        #cookieBanner {
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            z-index: 1000;
+            display: none;
+            font-size: 12px;
+            border-top: 2px solid #5a8fb3;
+        }
+
+        .mode-switch {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin: 0 0 16px;
+        }
+        .mode-btn {
+            padding: 12px 10px;
+            border: 1px solid #111;
+            border-radius: 7px;
+            color: #aaa;
+            background: linear-gradient(#444, #222);
+            font-weight: 900;
+            cursor: pointer;
+            letter-spacing: 1px;
+        }
+        .mode-btn.active {
+            color: #fff;
+            border-color: #5a8fb3;
+            background: linear-gradient(#376786, #18384c);
+        }
+        #tvPanel {
+            display: none;
+            width: 100%;
+            background: #101010;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 12px;
+            margin: 0 0 16px;
+        }
+        #tvPanel.visible { display: block; }
+        .tv-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 220px;
+            gap: 14px;
+            align-items: start;
+        }
+        #tvScreenArea {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            border: 7px solid #080808;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        #tvScreenArea video, #tvScreenArea iframe {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            background: #000;
+        }
+        #tvVideo { position: absolute; inset: 0; }
+        #tvPlaceholder {
+            position: absolute;
+            inset: 0;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0000bb;
+            color: #fff;
+            text-align: center;
+            font: 700 clamp(12px, 2vw, 22px) 'Share Tech Mono', monospace;
+            pointer-events: none;
+        }
+        #tvPlaceholder.buffering { background: #050505; color: #00ff00; }
+        #tvGlassOverlay {
+            position: absolute;
+            inset: 0;
+            z-index: 15;
+            display: none;
+            background: transparent;
+        }
+        .tv-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .tv-signal {
+            height: 22px;
+            position: relative;
+            background: #050505;
+            border: 1px solid #444;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        #tvSignalFill { height: 100%; width: 0; background: #f00; transition: width .25s; }
+        #tvSignalText {
+            position: absolute; inset: 0; display: grid; place-items: center;
+            color: #fff; font: 12px 'Share Tech Mono', monospace;
+        }
+        .tv-channel-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+        .tv-channel-nav button, #tvFullscreenBtn {
+            padding: 11px 6px; border: 1px solid #111; border-radius: 6px;
+            background: linear-gradient(#4a4a4a, #222); color: #fff;
+            font-weight: bold; cursor: pointer;
+        }
+        #tvChannelSelect {
+            width: 100%; min-width: 0; padding: 10px; border-radius: 6px;
+            background: #080808; color: #00ff00; border: 1px solid #555;
+            font: 12px 'Share Tech Mono', monospace;
+        }
+        #tvFullscreenBtn { background: #700; }
+
+        .tv-btn-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+        .tv-btn-grid .btn {
+            width: 100%;
+            min-width: 0;
+            padding: 14px 8px;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 12px;
+        }
+        .tv-extra-controls { display: grid; grid-template-columns: 1fr; }
+        #tvVolumeDisplay {
+            color: #aaa;
+            background: #080808;
+            border: 1px solid #333;
+            border-radius: 5px;
+            text-align: center;
+            padding: 8px;
+            font: bold 11px 'Roboto Mono', monospace;
+        }
+        #tvScreenArea.tv-lamp-0 { background: #000; }
+        #tvScreenArea.tv-lamp-1 { background: #20394a; }
+        #tvScreenArea.tv-lamp-2 { background: #3d4a20; }
+        #tvScreenArea.tv-lamp-3 { background: #4a2424; }
+        #tvScreenArea.tv-lamp-4 { background: #443c20; }
+        #tvScreenArea.tv-lamp-5 { background: #39234a; }
+        #tvScreenArea.tv-lamp-1 video,
+        #tvScreenArea.tv-lamp-2 video,
+        #tvScreenArea.tv-lamp-3 video,
+        #tvScreenArea.tv-lamp-4 video,
+        #tvScreenArea.tv-lamp-5 video { background: transparent; }
+        @media (max-width: 650px) {
+            .tv-controls { display: flex; }
+            .tv-btn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        @media (max-width: 380px) {
+            .tv-btn-grid { gap: 8px; }
+            .tv-btn-grid .btn {
+                min-height: 44px;
+                padding: 10px 5px;
+                font-size: 11px;
+            }
+        }
+
+        .tv-hidden { display: none !important; }
+        @media (max-width: 650px) {
+            /* Portrait: panel kontrol menggunakan lebar penuh di bawah layar TV. */
+            .tv-layout {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 12px;
+            }
+            .tv-controls {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                min-width: 0;
+                gap: 10px;
+            }
+            .tv-btn-grid {
+                display: grid;
+                width: 100%;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+            }
+            .tv-btn-grid .btn {
+                width: 100%;
+                min-width: 0;
+                min-height: 46px;
+                padding: 11px 8px;
+                font-size: 12px;
+                line-height: 1.2;
+            }
+            .tv-signal, #tvChannelSelect, .tv-extra-controls, #tvVolumeDisplay {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+        @media screen and (orientation: landscape) and (min-width: 560px) {
+            .radio-unit { max-width: 1100px; }
+            .radio-main { grid-template-columns: minmax(0, 1.15fr) minmax(240px, .85fr); }
+        }
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+
+<div id="cookieBanner">
+    Kami menggunakan cookie/local storage untuk favorit Anda. 
+    <button class="btn" style="padding: 5px 15px; margin-left:10px" onclick="acceptCookies()">Setuju</button>
+</div>
+
+<div class="radio-unit">
+    <div class="branding">QIA POCKET</div>
+    <div class="mode-switch">
+        <button class="mode-btn active" id="radioModeBtn" onclick="switchMode('radio')">RADIO</button>
+        <button class="mode-btn" id="tvModeBtn" onclick="switchMode('tv')">TV</button>
+    </div>
+
+    <div class="radio-main">
+    <div class="lcd-container">
+        <div class="lcd-screen" id="virtualScreen">
+            <div id="volumeOverlay">
+                <div style="font-family: 'Roboto Mono'; font-weight: bold; font-size: 18px;">VOLUME</div>
+                <div class="vol-bar-bg">
+                    <div id="vol-bar-fill"></div>
+                </div>
+                <div id="volPercent" style="font-family: 'Roboto Mono'; font-size: 14px; margin-top: 8px;">50%</div>
+            </div>
+
+            <div class="lcd-header">
+                <div id="timeDisplay">00:00 WIB</div>
+                <div class="signal-bars" id="signalBars">
+                    <div class="bar" style="--h: 6px;"></div>
+                    <div class="bar" style="--h: 9px;"></div>
+                    <div class="bar" style="--h: 12px;"></div>
+                    <div class="bar" style="--h: 15px;"></div>
+                    <div class="bar" style="--h: 18px;"></div>
+                </div>
+            </div>
+
+            <div class="content-area">
+                <div class="channel-info" id="mainChannelInfo">
+                    <div id="channelName">READY</div>
+                    <div id="statusDisplay">BUFFER: 0.0s</div>
+                </div>
+            </div>
+
+            <div class="tickers-area">
+                <div class="ticker-wrap quake-container">
+                    <div class="quake-mover" id="quakeMover">
+                        <span class="quake-item" id="quakeContent">Sinkronisasi BMKG...</span>
+                        <span class="quake-item" id="quakeContent2">Sinkronisasi BMKG...</span>
+                    </div>
+                </div>
+                <div class="ticker-wrap">
+                    <div class="news-mover" id="newsMover">
+                        <span class="news-item" id="newsContent">Memuat berita Google News...</span>
+                        <span class="news-item" id="newsContent2">Memuat berita Google News...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="btn-grid">
+        <button class="btn" onclick="prevFav()">FAV -</button>
+        <button class="btn" onclick="nextFav()">FAV +</button>
+        
+        <!-- Tombol Tambahan: Ditempatkan di bawah Fav- dan Fav+ -->
+        <button class="btn btn-nav-back" onclick="prevChannel()">CH -</button>
+        <button class="btn btn-nav-next" onclick="nextChannel()">CH +</button>
+
+        <button class="btn" onclick="adjustVol(-0.1)">VOL -</button>
+        <button class="btn" onclick="adjustVol(0.1)">VOL +</button>
+        <button class="btn btn-fav-toggle" id="favToggleBtn" onclick="toggleFavorite()">Fav</button>
+        <button class="btn" onclick="toggleLamp()">Lamp</button>
+    </div>
+    </div>
+
+    <section id="tvPanel" aria-label="TV Player">
+        <div class="tv-layout">
+            <div id="tvScreenArea">
+                <div id="tvPlaceholder">TEKAN CH ATAU PILIH CHANNEL</div>
+                <div id="tvGlassOverlay"></div>
+                <video autoplay id="tvVideo" playsinline></video>
+            </div>
+            <div class="tv-controls">
+                <div class="tv-signal">
+                    <div id="tvSignalFill"></div>
+                    <div id="tvSignalText">0%</div>
+                </div>
+                <div class="tv-btn-grid">
+                    <button class="btn" onclick="tvPrevFav()">FAV -</button>
+                    <button class="btn" onclick="tvNextFav()">FAV +</button>
+                    <button class="btn" onclick="tvPrevChannel()">CH -</button>
+                    <button class="btn" onclick="tvNextChannel()">CH +</button>
+                    <button class="btn" onclick="adjustTVVolume(-0.1)">VOL -</button>
+                    <button class="btn" onclick="adjustTVVolume(0.1)">VOL +</button>
+                    <button class="btn btn-fav-toggle" id="tvFavToggleBtn" onclick="toggleTVFavorite()">FAV</button>
+                    <button class="btn" onclick="toggleTVLamp()">LAMP</button>
+                </div>
+                <select id="tvChannelSelect" onchange="selectTVChannel(this.value)"></select>
+                <div class="tv-extra-controls">
+                    <button class="btn" id="tvFullscreenBtn" onclick="toggleTVFullscreen()">LAYAR PENUH</button>
+                </div>
+                <div id="tvVolumeDisplay">VOLUME 100%</div>
+            </div>
+        </div>
+    </section>
+    <div class="playlist-box" id="playlist"></div>
+</div>
+
+<audio id="radioPlayer"><source id="audioSource" src=""></audio>
+
+<script>
+    const radioChannels = [
+        { name: "PISS RADIO FM -CIAMIS", url: "https://svara-stream.radioddns.net/ciamis_pissfm_stereo" },
+        { name: "ADARADIO HD", url: "https://adaradio.kradionews.com/listen/adaradio/stream" },
+        { name: "ATTAQWA", url: "https://i.klikhost.com/8840/;" },
+        { name: "BEAT HD", url: "https://stream.beatradioid.com:8000/stream" },
+        { name: "BENS HD", url: "https://streaming.bensradio.com:8522/stream" },
+        { name: "CAMAJAYA", url: "https://ssg.streamingmurah.com:8078/stream/1/" },
+        { name: "CBB", url: "https://stream01-ssl.arenastreaming.com:8056/live" },
+        { name: "CLASSYNET FLAC", url: "https://streaming.classynetradio.com/listen/classy_netradio_indonesia/FLAC" },
+        { name: "DAHLIA HD", url: "https://svara-stream.radioddns.net/bandung_dahliafm" },
+        { name: "DFM", url: "https://i.klikhost.com/9000/stream" },
+        { name: "ELGANGGA", url: "https://b.alhastream.com:5140/radio" },
+        { name: "ELSHINTA", url: "https://stream-ssl.arenastreaming.com:8000/jakarta" },   
+        { name: "FRESS", url: "https://ny2.radio.serverroom.net/11185/stream" },
+        { name: "GALAU JIKAN", url: "https://radio.gjfm.my.id/listen/gjfm/siaran" },
+        { name: "GEN", url: "https://wz.mari.co.id:1936/noice_genfm/genfm/playlist.m3u8" },
+        { name: "GOLDEN HITS", url: "https://i.klikhost.com/9134/stream" },
+        { name: "I SWARA HD", url: "https://n0a.radiojar.com/4ywdgup3bnzuv" },
+        { name: "JIZ", url: "https://pu.klikhost.com/proxy/jizfm/stream" },
+        { name: "KANAL BEA CUKAI", url: "https://stream01-ssl.arenastreaming.com:8057/stream" },
+        { name: "KARMILA HD", url: "https://r8.siar.us:8030/karmilafm" },
+        { name: "KIJANG KENCANA", url: "https://a3.alhastream.com:1230/kijangkencana" },
+        { name: "KISI HD", url: "https://live.kisifm.com/listen/kisifm/kisifm" },
+        { name: "KLCBS HD", url: "https://streaming.klcbsofficial.com/listen/klcbs/klcbs" },
+        { name: "LOKER MUSIK", url: "https://stream.lokermusik.com/listen/lokermusik/lokermusik" },
+        { name: "MEDIACORP WARNA", url: "https://28453.live.streamtheworld.com/WARNA942FM_PREM_SC?dist=MPL&pname=TDSdk" },
+        { name: "MEGASWARA", url: "https://server.adyadigitalteknologi.com:8010/stream/1/" },
+        { name: "MERAH PUTIH", url: "https://wms.klikhost.com:8092/stream" },
+        { name: "METTA", url: "https://srv1.streamcast.my.id/listen/metta_solo_fm/radio.mp3" },
+        { name: "MFM HD", url: "https://mfm.isowae.com:8443/studio.mp3" },
+        { name: "MGT", url: "https://s1.gntr.net/listen/mgtradio/mgtradio" },
+        { name: "MNC TRIJAYA", url: "https://proxy.rctiplus.com/?name=http://8.215.206.157:8002/;" },
+        { name: "MOST", url: "https://ic.mari.co.id:8443/mostfm" },
+        { name: "MSK", url: "https://ssg.streamingmurah.com:8128/stream" },
+        { name: "MUARA", url: "https://ssg.streamingmurah.com:8778/stream/1/" },
+        { name: "MUSIC CITY", url: "https://securestreams7.autopo.st/?uri=http://sci.streamingmurah.com:8003/stream" },
+        { name: "MUSTANG", url: "https://ic.mari.co.id:8443/mustangfm" },
+        { name: "NINETYSIX", url: "https://c4.siar.us:8950/stream" },
+        { name: "PARAMUDA", url: "https://i.klikhost.com/8332/;" },
+        { name: "PINGUIN", url: "https://live.radiopinguinfm.com:8350/;stream.mp3" },
+        { name: "PRAMBORS", url: "https://n01-us.rcs.revma.com/h77wwp48kxcwv" },
+        { name: "PTPN SOLO", url: "https://ssg.streamingmurah.com:8040/stream/1/" },
+        { name: "RADIOQU BOGOR", url: "https://ssg.streamingmurah.com:8398/stream" },
+        { name: "RAMA", url: "https://i.klikhost.com/8330/;" },
+        { name: "RAS", url: "https://i.klikhost.com/9006/stream" },
+        { name: "RASIKA", url: "https://svara-stream.radioddns.net/rasikafm_stereo" },
+        { name: "RASIL", url: "https://ssg.streamingmurah.com:9300/;" },
+        { name: "REDJO BUNTUNG", url: "https://ssg.streamingmurah.com:9940/stream" },
+        { name: "RODJA", url: "https://live2.radiorodja.com/rodja.mp3" },
+        { name: "RRI PRO 3", url: "https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3" },
+        { name: "RRI VOI", url: "https://stream-node0.rri.co.id/streaming/25/9125/voi.mp3" },
+        { name: "RRI KENANGAN HD", url: "https://stream-node2.rri.co.id/streaming/40/9340/memori.mp3"},
+        { name: "RRI JAZZ HD",  url: "https://stream-node2.rri.co.id/streaming/40/9340/jazz.mp3" },
+        { name: "RRI DANGDUT", url: "https://stream-node2.rri.co.id/streaming/40/9340/dangdut.mp3" },
+        { name: "RRI BOGOR", url: "https://stream-node2.rri.co.id/streaming/19/9319/rribogorpro1.mp3" },
+        { name: "RRI DENPASAR", url: "https://stream-node0.rri.co.id/streaming/21/9021/rridenpasarpro1.mp3" },
+        { name: "RRI JAKARTA", url: "https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3" },
+        { name: "RRI LAMPUNG", url: "https://stream-node1.rri.co.id/streaming/12/9112/rrilampungpro1.mp3" },
+        { name: "RRI MANADO", url: "https://stream-node1.rri.co.id/streaming/40/9040/rrimanadopro1.mp3" },
+        { name: "RRI PONTIANAK", url: "https://stream-node1.rri.co.id/streaming/12/9212/rripontianakpro1.mp3" },
+        { name: "RRI YOGYAKARTA", url: "https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro1.mp3" },
+        { name: "RTB NASIONAL", url: "https://d2kziuzkf9oizb.cloudfront.net/rd005/playlist.m3u8" },
+        { name: "RTM NASIONAL", url: "https://22273.live.streamtheworld.com/NASIONAL_FMAAC_SC" },
+        { name: "SAMHAN", url: "https://a8.siar.us/listen/samhanjakarta/radio.mp3" },
+        { name: "SMART", url: "https://cast2.my-control-panel.com/proxy/radioso3/stream" },
+        { name: "SONORA", url: "https://sonora-radio.arenastreaming.com/8130/stream" },
+        { name: "STAR JOGJA", url: "https://live.solopos.com:8000/stream" },
+        { name: "SUARAGIRI", url: "https://azuracast.suzananet.com:8010/stream/1/" },
+        { name: "SUARA SALATIGA", url: "https://icecast.salatiga.go.id:8443/stream.ogg" },
+        { name: "SUARA SURABAYA", url: "https://c5.siar.us/proxy/ssfm/stream" },
+        { name: "SUZANA HD", url: "https://streaming.suzanafm.com:8000/stream/1/" },
+        { name: "TEBET RADIO", url: "https://stream-ssl.arenastreaming.com:8066/stream" },
+        { name: "TJ RADIO", url: "https://stream-eu-nc.arenastreaming.com:8847/stream" },
+        { name: "TRAX HD", url: "https://stream.radiojar.com/rrqf78p3bnzuv.mp3" },
+        { name: "TRL HD", url: "https://stream.radiojar.com/7csmg90fuqruv" },
+        { name: "URBAN", url: "https://a1.siar.us/listen/urbanradio/stream" },
+        { name: "UTY MEDARI", url: "https://secure.streaming.id/utyfmedari" },
+        { name: "VOKS JAKARTA", url: "https://svara-stream.radioddns.net/voksradiojakarta1" },
+        { name: "VOLARE", url: "https://streaming.volarefm.com/" },
+        { name: "YASIKA", url: "https://i.klikhost.com:9610/stream" },
+   ];
+
+    let currentIndex = 0;
+    let favorites = [];
+    let volumeTimeout;
+    const colors = ["#5a8fb3", "#8fb35a", "#b35a5a", "#b39b5a", "#8e5ab3"];
+    let currentColorIndex = 0;
+
+    const player = document.getElementById("radioPlayer");
+    const source = document.getElementById("audioSource");
+    const screen = document.getElementById("virtualScreen");
+
+    function initStorage() {
+        if (!localStorage.getItem('cookieConsent')) {
+            document.getElementById('cookieBanner').style.display = 'block';
+        } else {
+            loadFavorites();
+        }
+    }
+
+    function acceptCookies() {
+        localStorage.setItem('cookieConsent', 'true');
+        document.getElementById('cookieBanner').style.display = 'none';
+        loadFavorites();
+    }
+
+    function loadFavorites() {
+        const saved = localStorage.getItem('radioFavs');
+        if (saved) {
+            favorites = JSON.parse(saved);
+            buildPlaylist();
+        }
+    }
+
+    function saveFavorites() {
+        localStorage.setItem('radioFavs', JSON.stringify(favorites));
+    }
+
+    function toggleFavorite() {
+        const chName = radioChannels[currentIndex].name;
+        const favIdx = favorites.indexOf(chName);
+        if (favIdx > -1) favorites.splice(favIdx, 1);
+        else favorites.push(chName);
+        saveFavorites();
+        buildPlaylist();
+        updateFavButton();
+    }
+
+    function updateFavButton() {
+        const btn = document.getElementById('favToggleBtn');
+        const chName = radioChannels[currentIndex].name;
+        if (favorites.includes(chName)) {
+            btn.classList.add('is-favourited');
+            btn.innerText = "★ FAV";
+        } else {
+            btn.classList.remove('is-favourited');
+            btn.innerText = "FAV";
+        }
+    }
+
+    function buildPlaylist() {
+        const list = document.getElementById('playlist');
+        list.innerHTML = '';
+        radioChannels.forEach((ch, i) => {
+            const item = document.createElement('button');
+            item.className = 'playlist-item';
+            item.id = `item-${i}`;
+            const isFav = favorites.includes(ch.name);
+            item.innerHTML = `<span>${ch.name} ${isFav ? '<span class="fav-star">★</span>' : ''}</span> 
+                             <small style='opacity:0.4'>${(i+1).toString().padStart(2,'0')}</small>`;
+            item.onclick = () => loadChannel(i);
+            list.appendChild(item);
+        });
+        const activeItem = document.getElementById(`item-${currentIndex}`);
+        if(activeItem) activeItem.classList.add('active');
+        
+        // Memastikan scrollbar pada playlist box otomatis mengikuti channel aktif
+        if(activeItem) activeItem.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+
+    function loadChannel(index) {
+        currentIndex = index;
+        const ch = radioChannels[index];
+        document.querySelectorAll('.playlist-item').forEach(el => el.classList.remove('active'));
+        const activeItem = document.getElementById(`item-${index}`);
+        if(activeItem) activeItem.classList.add('active');
+        if(activeItem) activeItem.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        
+        document.getElementById('channelName').textContent = "TUNING...";
+        source.src = ch.url;
+        player.load();
+        player.play().then(() => { 
+            document.getElementById('channelName').textContent = ch.name; 
+        })
+        .catch(() => { 
+            document.getElementById('channelName').textContent = "NO SIGNAL"; 
+        });
+        updateFavButton();
+    }
+
+    // FUNGSI BARU: Pindah ke channel reguler sebelumnya (BACK)
+    function prevChannel() {
+        let newIndex = currentIndex - 1;
+        if (newIndex < 0) {
+            newIndex = radioChannels.length - 1;
+        }
+        loadChannel(newIndex);
+    }
+
+    // FUNGSI BARU: Pindah ke channel reguler berikutnya (NEXT)
+    function nextChannel() {
+        let newIndex = (currentIndex + 1) % radioChannels.length;
+        loadChannel(newIndex);
+    }
+
+    function nextFav() {
+        if (favorites.length === 0) return;
+        for (let i = 1; i <= radioChannels.length; i++) {
+            let checkIdx = (currentIndex + i) % radioChannels.length;
+            if (favorites.includes(radioChannels[checkIdx].name)) {
+                loadChannel(checkIdx);
+                break;
+            }
+        }
+    }
+
+    function prevFav() {
+        if (favorites.length === 0) return;
+        for (let i = 1; i <= radioChannels.length; i++) {
+            let checkIdx = (currentIndex - i + radioChannels.length) % radioChannels.length;
+            if (favorites.includes(radioChannels[checkIdx].name)) {
+                loadChannel(checkIdx);
+                break;
+            }
+        }
+    }
+
+    function toggleLamp() {
+        currentColorIndex = (currentColorIndex + 1) % colors.length;
+        screen.style.backgroundColor = colors[currentColorIndex];
+        // Overlay juga harus mengikuti warna agar transisinya halus
+        document.getElementById('volumeOverlay').style.backgroundColor = colors[currentColorIndex];
+    }
+
+    function fetchEarthquake() {
+        fetch('https://data.bmkg.go.id/DataMKG/TEWS/autogempa.json')
+        .then(r => r.json()).then(data => {
+            const g = data.Infogempa.gempa;
+            const txt = `[ INFO GEMPA TERKINI: MAGNITUDE ${g.Magnitude} - LOKASI: ${g.Wilayah} - WAKTU: ${g.Jam} ]`;
+            document.getElementById('quakeContent').textContent = txt;
+            document.getElementById('quakeContent2').textContent = txt;
+        });
+    }
+
+    function fetchNews() {
+        fetch('https://rss2json.com/api.json?rss_url=https://news.google.com/rss?hl=id&gl=ID&ceid=ID:id')
+        .then(r => r.json()).then(data => {
+            const news = data.items.map(i => i.title.toUpperCase()).join(' ••• ');
+            document.getElementById('newsContent').textContent = news + ' ••• ';
+            document.getElementById('newsContent2').textContent = news + ' ••• ';
+        });
+    }
+
+    function updateClock() {
+        const now = new Date();
+        document.getElementById('timeDisplay').textContent = `${now.getHours().toString().padStart(2,'0')}:${now.getMinutes().toString().padStart(2,'0')} WIB`;
+    }
+
+    function adjustVol(v) { 
+        player.volume = Math.max(0, Math.min(1, player.volume + v)); 
+        const overlay = document.getElementById('volumeOverlay');
+        const volFill = document.getElementById('vol-bar-fill');
+        const volPercent = document.getElementById('volPercent');
+        
+        overlay.style.display = 'flex';
+        const percentage = Math.round(player.volume * 100);
+        volFill.style.width = percentage + '%';
+        volPercent.textContent = percentage + '%';
+        
+        clearTimeout(volumeTimeout);
+        volumeTimeout = setTimeout(() => { overlay.style.display = 'none'; }, 1500);
+    }
+
+    function updateBufferBars() {
+        const bars = document.querySelectorAll('.bar');
+        if (player.buffered.length > 0) {
+            const buffer = player.buffered.end(player.buffered.length - 1) - player.currentTime;
+            document.getElementById('statusDisplay').textContent = `BUFFER: ${buffer.toFixed(1)}s`;
+            bars.forEach((b, i) => b.classList.toggle('active', i < Math.ceil(buffer/2)));
+        }
+    }
+
+
+
+    // ===== TV PLAYER: channel dan mesin pemutar dari Web TV Player =====
+    const tvChannels = [
+            {name: "000 TEKAN CH ATAU PILIH CHANNEL", url: "8.8.8.8", type: "m3u8"}, // Placeholder channel
+            {name: "001 METRO TV", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h12/02.m3u8", type: "m3u8"},
+            {name: "002 BTV", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h313/S2/mnf.m3u8", type: "m3u8"},
+            {name: "003 MDTV", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8", type: "m3u8"},
+            {name: "004 Rodja TV", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h233/02.m3u8", type: "m3u8"},
+            {name: "005 tvMu", url: "https://e.siar.us/live/tvmu.m3u8", type: "m3u8"},
+            {name: "006 Alwafa Tarim", url: "https://server.alwafatarim.tv/tv/hls/live/live.m3u8", type: "m3u8"},
+            {name: "007 MQTV", url: "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8", type: "m3u8"},
+            {name: "008 DMI TV", url: "https://tvstreamcast.com/tawaftv.m3u8", type: "m3u8"},
+            {name: "009 TV9", url: "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8", type: "m3u8"},
+            {name: "010 Surau TV", url: "https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8", type: "m3u8"},
+            {name: "011 Ahsan TV", url: "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8", type: "m3u8"},
+            {name: "012 Madani TV", url: "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8", type: "m3u8"},
+            {name: "013 Makkah TV", url: "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8", type: "m3u8"},
+            {name: "014 Salam TV", url: "https://live.salamtelevisi.com/hls/0/stream.m3u8", type: "m3u8"},
+            {name: "015 RTV", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h10/02.m3u8", type: "m3u8"},
+            {name: "016 TVRI Nasional", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h17/02.m3u8", type: "m3u8"},
+            {name: "017 Banten TV", url: "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8", type: "m3u8"},
+            {name: "018 Channel News Asia", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h29/02.m3u8", type: "m3u8"},
+            {name: "019 NHK World", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h23/02.m3u8", type: "m3u8"},
+            {name: "020 Al Jazeera", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h43/02.m3u8", type: "m3u8"},
+            {name: "021 Quran TV", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h15/02.m3u8", type: "m3u8"},
+            {name: "022 Garuda TV", url: "https://tvstreamcast.com/garudatv.m3u8", type: "m3u8"},
+            {name: "023 BRTV", url: "https://5bf7b725107e5.streamlock.net/brtv/brtv/chunklist_w577049828.m3u8", type: "m3u8"},
+            {name: "024 Jogja TV", url: "https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8", type: "m3u8"},
+
+            {name: "025 Caruban", url: "https://stream.carubantv.id/hls/0/stream.m3u8", type: "m3u8"},
+            {name: "026 Ficom", url: "https://v3.siar.us/ficomchannel/live/playlist.m3u8", type: "m3u8"},
+            {name: "027 MGS", url: "https://mgstv.siar.us/live/mgstv.m3u8", type: "m3u8"},
+            {name: "028 MOJI", url: "https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8", type: "m3u8"},
+            {name: "029 Nusantara TV", url: "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8", type: "m3u8"},
+            {name: "030 Stara TV", url: "https://jakarta.staratv.id/hls/0/stream.m3u8", type: "m3u8"},
+            {name: "031 tvOne", url: "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8", type: "m3u8"},
+            {name: "032 TVRI Jakarta", url: "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8", type: "m3u8"},
+           
+            {name: "904 Gempa Map", url: "rvtygG4n6ew", type: "youtube"},
+            {name: "000 TEST FEED", url: "https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8", type: "m3u8"},
+        ];
+
+    let tvInitialized = false;
+let tvCurrentIndex = 0;
+        let tvHls;
+        const tvPlayer = document.getElementById('tvVideo'); // Elemen <video>
+        const screenArea = document.getElementById('tvScreenArea');
+        const placeholder = document.getElementById('tvPlaceholder');
+        const glassOverlay = document.getElementById('tvGlassOverlay'); // Elemen lapisan kaca
+        const signalFill = document.getElementById('tvSignalFill');
+        const signalText = document.getElementById('tvSignalText');
+        const channelSelect = document.getElementById('tvChannelSelect');
+        const cinemaContainer = document.getElementById('tvPanel');
+        let bufferCheckInterval;
+        let signalTimeout;
+        let retryCount = 0;
+        const maxRetries = 5; // Maksimal percobaan ulang
+        const retryDelay = 3000; // Delay antara percobaan ulang dalam milidetik (3 detik)
+
+
+        /**
+         * Membersihkan semua pemutar yang sedang aktif dan menyembunyikan lapisan kaca.
+         */
+
+        // Kontrol TV mengikuti tata letak dan perilaku tombol pada radio player.
+        let tvFavorites = [];
+        let tvVolume = 1;
+        tvPlayer.volume = tvVolume;
+        let tvLampIndex = 0;
+        const tvLampColors = ["#000000", "#20394a", "#3d4a20", "#4a2424", "#443c20", "#39234a"];
+        let tvVolumeTimeout;
+
+        function loadTVFavorites() {
+            try {
+                const saved = localStorage.getItem('tvFavs');
+                tvFavorites = saved ? JSON.parse(saved) : [];
+                if (!Array.isArray(tvFavorites)) tvFavorites = [];
+            } catch (e) {
+                tvFavorites = [];
+            }
+            updateTVFavButton();
+        }
+
+        function saveTVFavorites() {
+            localStorage.setItem('tvFavs', JSON.stringify(tvFavorites));
+        }
+
+        function updateTVFavButton() {
+            const btn = document.getElementById('tvFavToggleBtn');
+            if (!btn || !tvChannels[tvCurrentIndex]) return;
+            const isFav = tvFavorites.includes(tvChannels[tvCurrentIndex].name);
+            btn.classList.toggle('is-favourited', isFav);
+            btn.textContent = isFav ? '★ FAV' : 'FAV';
+        }
+
+        function toggleTVFavorite() {
+            const name = tvChannels[tvCurrentIndex].name;
+            const index = tvFavorites.indexOf(name);
+            if (index >= 0) tvFavorites.splice(index, 1);
+            else tvFavorites.push(name);
+            saveTVFavorites();
+            updateTVFavButton();
+        }
+
+        function tvNextFav() {
+            if (!tvFavorites.length) return;
+            for (let step = 1; step <= tvChannels.length; step++) {
+                const index = (tvCurrentIndex + step) % tvChannels.length;
+                if (tvFavorites.includes(tvChannels[index].name)) {
+                    loadTVChannel(index);
+                    return;
+                }
+            }
+        }
+
+        function tvPrevFav() {
+            if (!tvFavorites.length) return;
+            for (let step = 1; step <= tvChannels.length; step++) {
+                const index = (tvCurrentIndex - step + tvChannels.length) % tvChannels.length;
+                if (tvFavorites.includes(tvChannels[index].name)) {
+                    loadTVChannel(index);
+                    return;
+                }
+            }
+        }
+
+        function sendYouTubeCommand(func, args = []) {
+            const iframe = document.getElementById('youtubePlayer');
+            if (!iframe || !iframe.contentWindow) return;
+            iframe.contentWindow.postMessage(JSON.stringify({
+                event: 'command',
+                func,
+                args
+            }), '*');
+        }
+
+        function adjustTVVolume(delta) {
+            tvVolume = Math.max(0, Math.min(1, tvVolume + delta));
+            tvPlayer.volume = tvVolume;
+            sendYouTubeCommand('setVolume', [Math.round(tvVolume * 100)]);
+            if (tvVolume === 0) sendYouTubeCommand('mute');
+            else sendYouTubeCommand('unMute');
+
+            const display = document.getElementById('tvVolumeDisplay');
+            display.textContent = `VOLUME ${Math.round(tvVolume * 100)}%`;
+            clearTimeout(tvVolumeTimeout);
+            tvVolumeTimeout = setTimeout(() => {
+                display.textContent = `VOLUME ${Math.round(tvVolume * 100)}%`;
+            }, 1500);
+        }
+
+        function toggleTVLamp() {
+            tvLampIndex = (tvLampIndex + 1) % tvLampColors.length;
+            screenArea.style.backgroundColor = tvLampColors[tvLampIndex];
+            // Mengganti warna bidang layar saat tidak ada gambar/ketika buffering.
+            placeholder.style.backgroundColor = tvLampColors[tvLampIndex];
+            screenArea.style.boxShadow = `inset 0 0 28px ${tvLampColors[tvLampIndex]}`;
+        }
+
+        function cleanupPlayer() {
+            // Hapus HLS.js
+            if (tvHls) {
+                tvHls.destroy();
+                tvHls = null;
+            }
+            // Hentikan interval dan timeout
+            if (signalTimeout) {
+                clearTimeout(signalTimeout);
+                signalTimeout = null;
+            }
+            if (bufferCheckInterval) {
+                clearInterval(bufferCheckInterval);
+                bufferCheckInterval = null;
+            }
+            // Hapus iframe YouTube jika ada
+            const youtubeIframe = document.getElementById('youtubePlayer');
+            if (youtubeIframe) {
+                youtubeIframe.remove();
+            }
+            // ** Sembunyikan lapisan kaca **
+            glassOverlay.style.display = 'none';
+
+            // Pastikan elemen <video> diatur ulang
+            tvPlayer.pause();
+            tvPlayer.src = '';
+            tvPlayer.load();
+            tvPlayer.style.display = 'block'; // Default kembali ke terlihat untuk HLS
+            // Hapus semua event listener pada elemen <video> 
+            tvPlayer.onplaying = null;
+            tvPlayer.onwaiting = null;
+            tvPlayer.oncanplay = null;
+            tvPlayer.onerror = null;
+            tvPlayer.onstalled = null;
+        }
+        
+        function populateDropdown() {
+            tvChannels.forEach((channel, index) => {
+                const option = document.createElement('option');
+                option.value = index;
+                // Tambahkan penanda [YOUTUBE] pada nama channel
+                const channelName = channel.type === "youtube" ? `${channel.name} Youtube` : channel.name;
+                option.textContent = channelName;
+                channelSelect.appendChild(option);
+            });
+        }
+
+        function updateSignalQuality(bufferedDuration, targetDuration) {
+            let percentage = 0;
+            if (targetDuration > 0) {
+                percentage = (bufferedDuration / targetDuration) * 100;
+            }
+            percentage = Math.min(percentage, 100); 
+
+            signalFill.style.width = percentage + '%';
+            signalText.textContent = Math.round(percentage) + '%';
+            // Change color based on signal strength
+            if (percentage > 75) {
+                signalFill.style.backgroundColor = '#00ff00'; 
+                signalText.style.color = '#eee';
+            } else if (percentage > 40) {
+                signalFill.style.backgroundColor = '#ffff00'; 
+                signalText.style.color = '#eee';
+            } else if (percentage > 0) {
+                signalFill.style.backgroundColor = '#ff6600'; 
+                signalText.style.color = '#eee';
+            } else {
+                signalFill.style.backgroundColor = '#ff0000'; 
+                signalText.style.color = '#eee';
+            }
+        }
+
+
+        function checkBufferProgress() {
+            if (tvPlayer.readyState > 0 && tvPlayer.buffered.length > 0) {
+                const buffered = tvPlayer.buffered;
+                const lastBufferedTime = buffered.end(buffered.length - 1);
+                const bufferedDuration = lastBufferedTime - tvPlayer.currentTime;
+                const targetBuffer = 10; 
+                updateSignalQuality(bufferedDuration, targetBuffer);
+            } else {
+                updateSignalQuality(0, 10); 
+            }
+        }
+
+        function showPlaceholder(show, message = "scanning..") {
+            placeholder.textContent = message;
+            if (show) {
+                placeholder.style.display = 'flex';
+                if (message === "BUFFERING...") {
+                    placeholder.classList.add('buffering');
+                } else {
+                    placeholder.classList.remove('buffering');
+                }
+            } else {
+                placeholder.style.display = 'none';
+                placeholder.classList.remove('buffering'); 
+            }
+        }
+
+        function retryCurrentChannel() {
+            if (retryCount < maxRetries) {
+                retryCount++;
+                console.log(`Mencoba ulang koneksi channel: ${tvChannels[tvCurrentIndex].name} (Percobaan ke-${retryCount})`);
+                showPlaceholder(true, "NO SIGNAL");
+                setTimeout(() => {
+                    loadTVChannel(tvCurrentIndex, true);
+                }, retryDelay);
+            } else {
+                console.error(`Gagal memuat channel setelah ${maxRetries} percobaan.`);
+                showPlaceholder(true, "NO SIGNAL");
+                updateSignalQuality(0, 10);
+                retryCount = 0;
+            }
+        }
+
+        function loadTVChannel(index, isRetry = false) {
+            const channel = tvChannels[index];
+
+            // 1. Bersihkan pemutar yang ada sebelum memuat channel baru
+            cleanupPlayer(); 
+            
+            if (!isRetry) { 
+                retryCount = 0;
+            }
+            tvCurrentIndex = index;
+            channelSelect.value = index;
+            updateTVFavButton();
+
+            showPlaceholder(true, "scanning.."); 
+            updateSignalQuality(0, 10);
+
+            if (channel.url === "8.8.8.8") {
+                tvPlayer.pause();
+                showPlaceholder(true, "TEKAN CH ATAU PILIH CHANNEL");
+                return;
+            }
+            
+            // ** 2. LOGIKA UNTUK YOUTUBE EMBED **
+            if (channel.type === "youtube") {
+                const videoId = channel.url;
+                
+                // Sembunyikan elemen <video> (m3u8 tvPlayer)
+                tvPlayer.style.display = 'none'; 
+                
+                const iframe = document.createElement('iframe');
+                iframe.id = 'youtubePlayer';
+                // URL Embed YouTube menggunakan ID video dari channel.url
+                iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=0&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}&rel=0&iv_load_policy=3&modestbranding=1`;
+                iframe.frameBorder = '0';
+                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                iframe.allowFullscreen = true;
+                
+                screenArea.appendChild(iframe);
+                
+                // ** Tampilkan lapisan kaca di atas tvPlayer YouTube setelah dimuat **
+                iframe.onload = () => {
+                    setTimeout(() => {
+                        sendYouTubeCommand('setVolume', [Math.round(tvVolume * 100)]);
+                        if (tvVolume === 0) sendYouTubeCommand('mute');
+                    }, 400);
+                    showPlaceholder(false); 
+                    updateSignalQuality(100, 10); // Simulasikan sinyal penuh untuk YouTube
+                    glassOverlay.style.display = 'block'; // Aktifkan lapisan kaca
+                };
+                
+                // Timeout sebagai fallback 
+                setTimeout(() => {
+                    if (placeholder.style.display !== 'none') {
+                         showPlaceholder(false); 
+                         glassOverlay.style.display = 'block'; // Aktifkan lapisan kaca
+                    }
+                }, 3000); 
+
+                console.log(`Memuat YouTube Live: ${channel.name} (Dilindungi Kaca)`);
+                return; // Berhenti di sini untuk channel YouTube
+            }
+            
+            // ** 3. LOGIKA UNTUK M3U8 (EXISTING HLS.JS LOGIC) **
+            
+            // Pastikan elemen <video> terlihat
+            tvPlayer.style.display = 'block';
+
+            // Set timeout untuk NO SIGNAL
+            signalTimeout = setTimeout(() => {
+                if (tvPlayer.paused || tvPlayer.ended || tvPlayer.buffered.length === 0) {
+                    showPlaceholder(true, "NO SIGNAL");
+                    updateSignalQuality(0, 10);
+                }
+            }, 5000); // 5 seconds timeout
+
+            if (Hls.isSupported()) {
+                tvHls = new Hls();
+                tvHls.loadSource(channel.url);
+                tvHls.attachMedia(tvPlayer);
+                
+                tvHls.on(Hls.Events.MANIFEST_PARSED, () => {
+                    tvPlayer.play().catch(e => console.error("Error playing video:", e));
+                    retryCount = 0;
+                });
+
+                tvHls.on(Hls.Events.BUFFER_APPENDED, () => {
+                    checkBufferProgress();
+                });
+
+                tvHls.on(Hls.Events.ERROR, (event, data) => {
+                    console.error("HLS Error:", data);
+                    if (data.fatal) {
+                        switch(data.type) {
+                            case Hls.ErrorTypes.NETWORK_ERROR:
+                                console.error("Fatal network error encountered, trying to recover...", data);
+                                if (data.details === Hls.ErrorDetails.MANIFEST_LOAD_ERROR || 
+                                    data.details === Hls.ErrorDetails.MANIFEST_PARSE_ERROR ||
+                                    data.details === Hls.ErrorDetails.LEVEL_LOAD_ERROR ||
+                                    data.details === Hls.ErrorDetails.FRAG_LOAD_ERROR) {
+                                        retryCurrentChannel(); 
+                                } else {
+                                    tvHls.startLoad(); 
+                                }
+                                break;
+                            case Hls.ErrorTypes.MEDIA_ERROR:
+                                console.error("Fatal media error encountered, trying to recover...", data);
+                                tvHls.recoverMediaError(); 
+                                break;
+                            default:
+                                tvHls.destroy();
+                                showPlaceholder(true, "NO SIGNAL"); 
+                                updateSignalQuality(0, 10);
+                                retryCurrentChannel(); 
+                                break;
+                        }
+                    } else if (data.type === Hls.ErrorTypes.NETWORK_ERROR && data.details === Hls.ErrorDetails.FRAG_LOAD_ERROR) {
+                        console.warn("Non-fatal fragment load error.");
+                        if (tvPlayer.paused || tvPlayer.ended || tvPlayer.buffered.length === 0) {
+                             console.warn("Player stalled, attempting retry due to fragment load error.");
+                             retryCurrentChannel();
+                        }
+                    }
+                });
+            } else if (tvPlayer.canPlayType('application/vnd.apple.mpegurl')) {
+                tvPlayer.src = channel.url;
+                tvPlayer.play().catch(e => console.error("Error playing video:", e));
+                retryCount = 0;
+            } else {
+                alert("Browser tidak mendukung HLS.");
+                showPlaceholder(true, "NO SIGNAL");
+                updateSignalQuality(0, 10);
+                return;
+            }
+
+            // Daftarkan ulang event listener untuk M3U8 stream
+            tvPlayer.onplaying = () => {
+                showPlaceholder(false);
+                if (signalTimeout) {
+                    clearTimeout(signalTimeout); 
+                }
+                retryCount = 0;
+                if (!bufferCheckInterval) { 
+                    bufferCheckInterval = setInterval(checkBufferProgress, 500);
+                }
+            };
+
+            tvPlayer.onwaiting = () => {
+                if (tvPlayer.buffered.length > 0 && tvPlayer.currentTime < tvPlayer.buffered.end(tvPlayer.buffered.length - 1)) {
+                    showPlaceholder(true, "BUFFERING..."); 
+                } else {
+                    showPlaceholder(true, "scanning.."); 
+                }
+                if (signalTimeout) {
+                    clearTimeout(signalTimeout); 
+                }
+            };
+
+            tvPlayer.oncanplay = () => {
+                showPlaceholder(false);
+                if (signalTimeout) {
+                    clearTimeout(signalTimeout); 
+                }
+            };
+
+            tvPlayer.onerror = () => {
+                console.error("Video element error:", tvPlayer.error);
+                if (tvPlayer.error && (tvPlayer.error.code === MediaError.MEDIA_ERR_NETWORK || tvPlayer.error.code === MediaError.MEDIA_ERR_DECODE)) {
+                    showPlaceholder(true, "NO SIGNAL"); 
+                    updateSignalQuality(0, 10);
+                    if (signalTimeout) {
+                        clearTimeout(signalTimeout);
+                    }
+                    retryCurrentChannel(); 
+                } else {
+                    showPlaceholder(true, "NO SIGNAL"); 
+                    updateSignalQuality(0, 10);
+                }
+            };
+
+            tvPlayer.onstalled = () => {
+                console.warn("Video playback stalled.");
+                const buffered = tvPlayer.buffered;
+                const bufferedDuration = buffered.length > 0 ? (buffered.end(buffered.length - 1) - tvPlayer.currentTime) : 0;
+                if (bufferedDuration < 2) { 
+                    showPlaceholder(true, "NO SIGNAL"); 
+                    updateSignalQuality(0, 10);
+                    if (signalTimeout) {
+                        clearTimeout(signalTimeout);
+                    }
+                    retryCurrentChannel(); 
+                }
+            };
+
+            tvPlayer.onloadedmetadata = () => {
+                checkBufferProgress();
+            };
+        }
+
+        function tvNextChannel() {
+            tvCurrentIndex = (tvCurrentIndex + 1) % tvChannels.length;
+            loadTVChannel(tvCurrentIndex);
+        }
+
+        function tvPrevChannel() {
+            tvCurrentIndex = (tvCurrentIndex - 1 + tvChannels.length) % tvChannels.length;
+            loadTVChannel(tvCurrentIndex);
+        }
+
+        function selectTVChannel(index) {
+            loadTVChannel(Number(index));
+            channelSelect.blur();
+        }
+
+        function toggleTVFullscreen() {
+            if (!document.fullscreenElement) {
+                if (cinemaContainer.requestFullscreen) {
+                    cinemaContainer.requestFullscreen();
+                } else if (cinemaContainer.webkitRequestFullscreen) { /* Safari */
+                    cinemaContainer.webkitRequestFullscreen();
+                } else if (cinemaContainer.msRequestFullscreen) { /* IE11 */
+                    cinemaContainer.msRequestFullscreen();
+                }
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                } else if (document.webkitExitFullscreen) { /* Safari */
+                    document.webkitExitFullscreen();
+                } else if (document.msExitFullscreen) { /* IE11 */
+                    document.msExitFullscreen();
+                }
+            }
+        }
+
+        function initializeTV() {
+            loadTVFavorites();
+            if (!document.getElementById('tvChannelSelect').options.length) {
+                populateDropdown();
+            }
+            if (!tvInitialized) {
+                tvInitialized = true;
+                loadTVChannel(tvCurrentIndex);
+            }
+        }
+
+
+    function switchMode(mode) {
+        const isTV = mode === 'tv';
+        document.querySelector('.radio-main').classList.toggle('tv-hidden', isTV);
+        document.getElementById('playlist').classList.toggle('tv-hidden', isTV);
+        document.getElementById('tvPanel').classList.toggle('visible', isTV);
+        document.getElementById('radioModeBtn').classList.toggle('active', !isTV);
+        document.getElementById('tvModeBtn').classList.toggle('active', isTV);
+
+        if (isTV) {
+            // Hentikan audio radio agar kedua siaran tidak berbunyi bersamaan.
+            player.pause();
+            initializeTV();
+        } else {
+            // Hentikan TV dan lanjutkan stasiun radio yang sebelumnya aktif.
+            if (tvInitialized) cleanupPlayer();
+            if (source.src) {
+                player.play().catch(() => {
+                    document.getElementById('channelName').textContent = 'TEKAN CH UNTUK MEMUTAR';
+                });
+            }
+        }
+    }
+
+    initStorage();
+    buildPlaylist();
+    updateClock();
+    fetchNews();
+    fetchEarthquake();
+    setInterval(updateClock, 1000);
+    setInterval(updateBufferBars, 500);
+    setInterval(fetchNews, 300000);
+    setInterval(fetchEarthquake, 60000);
+    setTimeout(() => loadChannel(0), 1000);
+</script>
+</body>
+</html>
