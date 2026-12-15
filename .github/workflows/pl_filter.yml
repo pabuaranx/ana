@@ -1,0 +1,51 @@
+name: Filter Pl M3U
+
+on:
+  schedule:
+    # Setiap 30 menit (UTC)
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  run-filter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run pl_filter.py
+        env:
+          SOURCE_URL: "https://tvplay.my.id/tvku/tvlokal/index.php?key=44ZKZU"
+          USER_AGENT: "okhttp/4.11.0"
+          TARGET_KEYWORDS: "LIGA EROPA"
+          OUTPUT_DIR: "output"
+        run: python pl_filter.py
+
+      - name: Upload playlist artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: filtered-playlist
+          path: output/
+          if-no-files-found: error
+
+      - name: Commit updated playlist to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if ! git diff --staged --quiet; then
+            git commit -m "Update filtered playlist"
+            git push
+          else
+            echo "Tidak ada perubahan playlist untuk di-commit."
+          fi
